@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/*.csv
+!data/.gitkeep
+logs/
+airflow.db
+airflow.cfg
+unittests.cfg
+webserver_config.py
